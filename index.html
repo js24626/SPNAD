@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>SPNAD</title>
+    <link href="https://db.onlinewebfonts.com/c/6ee165b99b3764ca153ac54cd9a2517a?family=Wulf+Utility+W00+Regular" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="antialiased text-slate-900 bg-slate-50">
+<section
+  class="relative w-full min-h-screen bg-center bg-cover bg-no-repeat text-white"
+  style="background-image: url('/images/bg.png');"
+>
+<!-- 📱 MOBILE NAVBAR -->
+<nav class="absolute top-5 left-0 w-full flex items-center px-4 z-50 md:hidden">
+
+  <!-- NAVBAR BACKGROUND -->
+  <div class="absolute inset-0 bg-[#FFF4DD] border-4 border-black 
+              rounded-2xl shadow-2xl h-16 w-full"></div>
+
+  <!-- LOGO LEFT -->
+  <div class="relative bg-white mt-1 rounded-xl p-1 shadow-xl border border-black z-10">
+    <img src="/images/navlogo.png" class="w-12 h-12 object-contain" />
+  </div>
+
+  <!-- SPACER TO PUSH ICONS TO END -->
+  <div class="flex-1"></div>
+
+  <!-- SOCIAL ICONS + HAMBURGER (RIGHT END) -->
+  <div class="relative z-10 flex items-center gap-3">
+    <img src="/images/twitter.png" class="w-10 h-10 bg-white rounded-md shadow border-2 border-black" />
+    <img src="/images/telegram.png" class="w-10 h-10 bg-white rounded-md shadow border-2 border-black" />
+
+    <!-- BLACK HAMBURGER BUTTON -->
+    <button id="menuBtn" class="text-3xl font-bold text-black">☰</button>
+  </div>
+
+  <!-- MOBILE MENU -->
+  <div id="mobileMenu"
+    class="hidden text-black absolute top-20 right-5 bg-[#FFF4DD] border-4 border-black rounded-xl p-4
+           flex flex-col gap-4 w-40 shadow-xl z-20">
+    <a href="#about" class="font-bold text-lg hover:text-purple-600">ABOUT</a>
+    <a href="#tokenomics" class="font-bold text-lg hover:text-purple-600">TOKENOMICS</a>
+    <a href="#roadmap" class="font-bold text-lg hover:text-purple-600">ROADMAP</a>
+    <a href="#faq" class="font-bold text-lg hover:text-purple-600">FAQ</a>
+  </div>
+
+</nav>
+
+
+
+
+<!-- 🖥 DESKTOP NAVBAR -->
+<nav class="hidden md:flex absolute top-10 left-1/2 -translate-x-1/2 z-50 w-full justify-center">
+  <div class="relative flex items-center bg-[#FFF4DD] px-20 py-4 rounded-2xl text-black shadow-2xl border-4 border-black 
+              w-[65vw] max-w-6xl pr-32 h-20">
+
+    <!-- LEFT NAV -->
+    <div class="flex items-center ml-6 gap-12">
+      <a href="#about" class="font-bold text-2xl leading-none hover:text-purple-600">ABOUT</a>
+      <a href="#tokenomics" class="font-bold text-2xl leading-none hover:text-purple-600">TOKENOMICS</a>
+    </div>
+
+    <div class="flex-1"></div>
+
+    <!-- CENTER LOGO -->
+    <div class="absolute left-1/2 -translate-x-1/2 -top-3">
+      <div class="bg-white rounded-xl p-2 shadow-xl">
+        <img src="/images/navlogo.png" class="w-20 h-20 object-contain" />
+      </div>
+    </div>
+
+    <div class="flex-1"></div>
+
+    <!-- RIGHT NAV -->
+    <div class="flex items-center gap-12">
+      <a href="#roadmap" class="font-bold text-2xl leading-none hover:text-purple-600">ROADMAP</a>
+      <a href="#faq" class="font-bold text-2xl leading-none hover:text-purple-600 mr-16">FAQ</a>
+    </div>
+
+    <!-- SOCIAL ICONS -->
+    <div class="absolute right-0 top-1/2 -translate-y-1/2 flex items-center gap-3 pr-3">
+      <img src="/images/twitter.png" class="w-14 h-14 bg-white rounded-md shadow border-2 border-black" />
+      <img src="/images/telegram.png" class="w-14 h-14 bg-white rounded-md shadow border-2 border-black" />
+    </div>
+  </div>
+</nav>
+
+
+<!-- DESKTOP LOGO BELOW -->
+<div class="hidden md:block absolute top-36 left-1/2 -translate-x-1/2 z-40 ml-16">
+  <img src="/images/text.png" class="w-[700px] h-auto object-contain" alt="Logo"/>
+</div>
+
+<!-- MOBILE LOGO CENTER -->
+<div class="md:hidden absolute ml-6 top-36 left-1/2 -translate-x-1/2 z-40 w-full flex justify-center">
+  <img src="/images/text.png" class="w-[85vw] h-auto object-contain" alt="Logo"/>
+</div>
+
+<!-- BUY BUTTON -->
+<div class="absolute bottom-5 left-1/2 -translate-x-1/2 z-40">
+  <img src="/images/buynow.png"
+    class="w-[200px] md:w-[200px] h-auto object-contain transition-transform duration-300 hover:scale-105"
+  />
+</div>
+
+</section>
+
+
+   <!-- STRIP SECTION – HIDE ONLY ON MOBILE -->
+<section class="w-full h-[100px] bg-no-repeat bg-cover bg-center hidden md:block"
+  style="background-image: url('/images/strip.PNG');"></section>
+<section id="about" class="w-full py-20 px-6 md:px-12 lg:px-24 bg-[#0B0821] text-white">
+  <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+
+    <!-- LEFT: ONE BIG IMAGE -->
+    <div class="flex justify-center relative">
+      <img 
+        src="/images/about.png"
+        alt="About Image"
+        class="w-[550px] h-auto rounded-2xl shadow-2xl object-cover"
+      />
+
+      <!-- ⭐ STAR IMAGE AT BOTTOM-LEFT -->
+      <img 
+        src="/images/star.png"
+        alt="Star"
+        class="absolute -bottom-6 -left-6 w-16 h-16 object-contain drop-shadow-xl"
+      />
+    </div>
+
+    <!-- RIGHT: Text + Buy Button -->
+    <div>
+      <h2 
+        class="text-5xl md:text-6xl lg:text-7xl font-extrabold leading-tight 
+               drop-shadow-[0_6px_0_rgba(0,0,0,0.6)]"
+      
+      >
+        About the<br/>Project
+      </h2>
+
+      <p class="mt-8 text-lg leading-relaxed opacity-90">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+        labore et dolore magna aliqua. Ut enim ad minim veniam.
+      </p>
+
+      <p class="mt-4 text-lg leading-relaxed opacity-90">
+        Quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+      </p>
+
+      <!-- BUY BUTTON -->
+      <div class="mt-10">
+        <a href="#buy" class="inline-block transition-transform duration-200 hover:scale-105">
+          <img 
+            src="/images/buynow.png"
+            class="w-[200px] h-auto object-contain drop-shadow-[0_8px_0_rgba(0,0,0,0.55)]"
+            alt="Buy Now"
+          />
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- 📱 MOBILE / 🖥 DESKTOP TOKONOMICS -->
+<section id="tokenomics" class="w-full min-h-screen bg-[#0B0821] flex items-center justify-center">
+  <!-- DESKTOP -->
+  <img src="/images/tokonomics.png" class="hidden md:block w-full h-full object-cover" />
+
+  <!-- MOBILE IMAGE -->
+  <img src="/images/mobtok.png" class="md:hidden w-full h-auto object-contain" />
+</section>
+
+
+
+    
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+  font-family: "Wulf Utility W00 Regular", sans-serif;
+}
+
+    </style>
+    <script>
+  const menuBtn = document.getElementById("menuBtn");
+  const mobileMenu = document.getElementById("mobileMenu");
+
+  menuBtn.addEventListener("click", () => {
+    mobileMenu.classList.toggle("hidden");
+  });
+</script>
+
+
+  </body>
+</html>
